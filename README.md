@@ -1,15 +1,23 @@
 # H. Brian
 
-I run [Rumi Robotics](https://rumirobotics.com/), an independent lab exploring how to make robot learning more reliable and accessible.
+I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how affordable robots learn and how we decide whether they succeeded. My work so far uses software, simulation and public robot recordings.
 
-I build open-source tools for people working with affordable robots. When I find a problem, I try to reproduce it and share a small test or fix with the maintainers.
+[![A simulated arm releases a cube that catches on the rim](https://raw.githubusercontent.com/H-Brian/rumi-research/main/studies/scara-insertion/lower.gif)](https://rumirobotics.com/research/briefs/scara-insertion/)
 
-### [Nightbench](https://github.com/H-Brian/nightbench)
+*MuJoCo simulation. A 3 mm aiming error is enough to miss. [Compare three replays](https://rumirobotics.com/research/briefs/scara-insertion/).*
 
-Check robot demonstrations before training. [Try the free browser diagnostic](https://rumirobotics.com/diagnose/) on a public LeRobot dataset or [run Inspect locally](https://github.com/H-Brian/nightbench/blob/main/INSPECT.md).
+## Try the work
 
-### [Rumi Research](https://github.com/H-Brian/rumi-research)
+- [**Nightbench**](https://github.com/H-Brian/nightbench) checks LeRobot datasets. [Run the browser diagnostic](https://rumirobotics.com/diagnose/) or [try four examples locally](https://github.com/H-Brian/nightbench/blob/main/CHECK.md).
+- [**Did the robot really succeed?**](https://rumirobotics.com/workshop/) is a free 60-minute workshop. Run it with a browser, a partner and a little skepticism. [Instructor guide](https://rumirobotics.com/workshop/instructor.html)
+- [**Rumi Research**](https://github.com/H-Brian/rumi-research) publishes test code, data and limitations. [Reproduce a result](https://github.com/H-Brian/rumi-research/blob/main/REPLICATE.md).
 
-I test emerging technologies against simple alternatives and publish what worked, what failed and what remains uncertain. [Explore the research agenda](https://rumirobotics.com/research/).
+## Three findings
 
-[Lab Journal](https://rumirobotics.com/library/) · [Contact me](mailto:hbriandev@proton.me)
+- [A recording error](https://rumirobotics.com/video-boundary/) paired 9 of 40 commands with the wrong image after a forced frame drop. [LeRobot PR discussion](https://github.com/huggingface/lerobot/pull/4989#issuecomment-7886715152)
+- [Video duration alone](https://rumirobotics.com/judge-audit/) matched 463 of 495 human decisions on two public SO-101 tasks.
+- [A gripper reopening](https://rumirobotics.com/research/briefs/completion-audit/) falsely approved 83 of 103 failed placements in a shelf simulation.
+
+I also shared [a check for misleading spread on constant sensors](https://github.com/huggingface/lerobot/issues/5289#issuecomment-7886723844) with LeRobot maintainers. Independent reruns and counterexamples are welcome.
+
+[Lab Journal](https://rumirobotics.com/library/) · [Hugging Face](https://huggingface.co/spaces/H-Brian/nightbench) · [Contact me](mailto:hbrian@rumirobotics.com)
