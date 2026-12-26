@@ -6,6 +6,8 @@ I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how
 
 *MuJoCo simulation. A 3 mm aiming error is enough to miss. [Compare three replays](https://rumirobotics.com/research/briefs/scara-insertion/).*
 
+**[Do five simulators agree?](https://rumirobotics.com/research/cross-simulator/)** I tried the same 128 placements in MuJoCo, Bullet, Jolt, PhysX and Drake. The five split on 67 outcomes. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Code and results](https://github.com/H-Brian/rumi-research/tree/main/studies/arm-transfer)
+
 ## Try the work
 
 - [**Nightbench**](https://github.com/H-Brian/nightbench) checks LeRobot datasets. [Run the browser diagnostic](https://rumirobotics.com/diagnose/) or [try four examples locally](https://github.com/H-Brian/nightbench/blob/main/CHECK.md).
