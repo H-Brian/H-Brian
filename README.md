@@ -8,6 +8,8 @@ I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how
 
 **[Do five simulators agree?](https://rumirobotics.com/research/cross-simulator/)** I tried the same 128 placements in MuJoCo, Bullet, Jolt, PhysX and Drake. The five split on 67 outcomes. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Code and results](https://github.com/H-Brian/rumi-research/tree/main/studies/arm-transfer)
 
+**New: [Can AI identify robot events?](https://github.com/H-Brian/rumi-research/tree/main/studies/gam-robot-timing)** In 12 engineered simulated clips, GAM triggered on all 22 absent-event queries under four configurations. RGB triggered on two. A limited negative result, not physical validation or a general model claim.
+
 ## Try the work
 
 - [**Nightbench**](https://github.com/H-Brian/nightbench) checks LeRobot datasets. [Run the browser diagnostic](https://rumirobotics.com/diagnose/) or [try four examples locally](https://github.com/H-Brian/nightbench/blob/main/CHECK.md).
