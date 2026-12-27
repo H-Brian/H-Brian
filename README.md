@@ -8,7 +8,7 @@ I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how
 
 **[Do five simulators agree?](https://rumirobotics.com/research/cross-simulator/)** I tried the same 128 placements in MuJoCo, Bullet, Jolt, PhysX and Drake. The five split on 67 outcomes. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Code and results](https://github.com/H-Brian/rumi-research/tree/main/studies/arm-transfer)
 
-**New: [Can a gripper marker distinguish a drop?](https://github.com/H-Brian/rumi-research/tree/68edf7e64d1293973b4dcc0bf2c089b8c4d79201/studies/gripper-drop-timing)** In two matched contact-solver simulations, a causal visual rule detected 20/24 falls and flagged 0/24 negatives in each; four shared occlusion/distractor cases were missed. No hardware or automated stop claim.
+**[When does a second gripper marker help?](https://github.com/H-Brian/rumi-research/tree/953d44dac7c69fb1207bc27b8c66e2be2acc7f26/studies/two-gripper-markers)** With the first marker briefly covered beside a small distractor, a backup raised simulated fall detections from 0/32 to 32/32 in each physics engine. In a clear view both methods already caught every fall. Two similar objects left every guarded decision at the episode level unknown. [Explore the comparison](https://rumirobotics.com/research/briefs/two-gripper-markers/).
 
 **[Can AI identify robot events?](https://github.com/H-Brian/rumi-research/tree/main/studies/gam-robot-timing)** In 12 engineered simulated clips, GAM triggered on all 22 absent-event queries under four configurations. RGB triggered on two. A limited negative result, not physical validation or a general model claim.
 
