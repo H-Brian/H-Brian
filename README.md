@@ -2,7 +2,7 @@
 
 I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how affordable robots learn and how we decide whether they succeeded. My work so far uses software, simulation and public robot recordings.
 
-**[Can we trust robot code written by AI?](https://rumirobotics.com/research/agentic-robotics/)** When an AI-written program says “done,” did the cube stay on the shelf? I plan to check that in simulation and test whether a fix still works when the scene changes. [Read the study plan](https://github.com/H-Brian/rumi-research/tree/main/programs/agentic-robotics).
+**[Can a robot act on an old picture?](https://rumirobotics.com/clock-check/)** In my moving-target simulation, a 200 ms delay cut successful placements from 34 to 11 of 50. Predicting ahead recovered 22 but asked for more acceleration. I’m testing how to verify what happens after a generated routine runs. [Reproduce the result](https://github.com/H-Brian/rumi-research/tree/main/studies/observation-age) · [Research agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md#verifying-generated-routines).
 
 [![A simulated arm releases a cube that catches on the rim](https://raw.githubusercontent.com/H-Brian/rumi-research/main/studies/scara-insertion/lower.gif)](https://rumirobotics.com/research/briefs/scara-insertion/)
 
