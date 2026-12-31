@@ -1,6 +1,8 @@
 # H. Brian
 
-I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how affordable robots learn and how we decide whether they succeeded. My work so far uses software, simulation and public robot recordings.
+I run [Rumi Robotics](https://rumirobotics.com/), an independent applied robotics research lab. We combine robotics research, computer science, and mathematics to expand what robots can learn, where they can work, and what they can do for people.
+
+I build software for robots people already own. Explore [the research](https://github.com/H-Brian/rumi-research), try [Nightbench](https://github.com/H-Brian/nightbench), or start with [the robotics primer](https://rumirobotics.com/primer/).
 
 **[Can a robot act on an old picture?](https://rumirobotics.com/clock-check/)** In my moving-target simulation, a 200 ms delay cut successful placements from 34 to 11 of 50. Predicting ahead recovered 22 but asked for more acceleration. I’m testing how to verify what happens after a generated routine runs. [Reproduce the result](https://github.com/H-Brian/rumi-research/tree/main/studies/observation-age) · [Research agenda](https://github.com/H-Brian/rumi-research/blob/main/AGENDA.md#verifying-generated-routines).
 
@@ -8,7 +10,7 @@ I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how
 
 *MuJoCo simulation. A 3 mm aiming error is enough to miss. [Compare three replays](https://rumirobotics.com/research/briefs/scara-insertion/).*
 
-**[Do five simulators agree?](https://rumirobotics.com/research/cross-simulator/)** I tried the same 128 placements in MuJoCo, Bullet, Jolt, PhysX and Drake. The five split on 67 outcomes. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Code and results](https://github.com/H-Brian/rumi-research/tree/main/studies/arm-transfer)
+**[Do five simulators agree?](https://rumirobotics.com/research/cross-simulator/)** I tried the same 128 placements in MuJoCo, Bullet, Jolt, PhysX, and Drake. The five split on 67 outcomes. [Evidence matrix](https://rumirobotics.com/research/cross-simulator/#matrix) · [Code and results](https://github.com/H-Brian/rumi-research/tree/main/studies/arm-transfer)
 
 **[When does a second gripper marker help?](https://github.com/H-Brian/rumi-research/tree/953d44dac7c69fb1207bc27b8c66e2be2acc7f26/studies/two-gripper-markers)** With the first marker briefly covered beside a small distractor, a backup raised simulated fall detections from 0/32 to 32/32 in each physics engine. In a clear view both methods already caught every fall. Two similar objects left every guarded decision at the episode level unknown. [Explore the comparison](https://rumirobotics.com/research/briefs/two-gripper-markers/).
 
@@ -17,8 +19,8 @@ I run [Rumi Robotics](https://rumirobotics.com/), an independent lab testing how
 ## Try the work
 
 - [**Nightbench**](https://github.com/H-Brian/nightbench) checks LeRobot datasets. [Run the browser diagnostic](https://rumirobotics.com/diagnose/) or [try four examples locally](https://github.com/H-Brian/nightbench/blob/main/CHECK.md).
-- [**Did the robot really succeed?**](https://rumirobotics.com/workshop/) is a free 60-minute workshop. Run it with a browser, a partner and a little skepticism. [Instructor guide](https://rumirobotics.com/workshop/instructor.html)
-- [**Rumi Research**](https://github.com/H-Brian/rumi-research) publishes test code, data and limitations. [Reproduce a result](https://github.com/H-Brian/rumi-research/blob/main/REPLICATE.md).
+- [**Did the robot really succeed?**](https://rumirobotics.com/workshop/) is a free 60-minute workshop. Run it with a browser, a partner, and a little skepticism. [Instructor guide](https://rumirobotics.com/workshop/instructor.html)
+- [**Rumi Research**](https://github.com/H-Brian/rumi-research) publishes test code, data, and limitations. [Reproduce a result](https://github.com/H-Brian/rumi-research/blob/main/REPLICATE.md).
 
 ## Three findings
 
